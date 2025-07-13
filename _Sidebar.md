@@ -7,7 +7,7 @@
 <!-- 섹션 -->
 <h1> 구성원 소개 </h1>
     <ul>
-        <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90-%EC%86%8C%EA%B0%9C">김흥래</a> </li>
+        <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EA%B9%80%ED%9D%A5%EB%9E%98">김흥래</a> </li>
         <li><a href="#"> 홍길동</a> </li>
     </ul>
 <br>
