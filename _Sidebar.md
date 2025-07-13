@@ -1,6 +1,6 @@
 <!-- 섹션 -->
 <h1> 프로젝트 소개 </h1>
-블라블라
+<a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B2%80%EC%83%89%EC%96%B4-%EC%84%9C%EB%B9%84%EC%8A%A4">김흥래</a>
 <br>
 
 
