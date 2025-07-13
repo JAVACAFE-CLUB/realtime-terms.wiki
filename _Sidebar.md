@@ -20,7 +20,7 @@
             카테고리1
         </summary>
         <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">내용1</a></li>
-            <li><a href="https://lucas.codesquad.kr/main/">내용2</a></li>
+            <li><a href="#">내용1</a></li>
+            <li><a href="#">내용2</a></li>
         </ul>
     </details>
