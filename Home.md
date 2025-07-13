@@ -1,2 +1,1 @@
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/424688e0-200a-48f7-9bd3-b4012cb35343" />
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/513eda25-f0ff-45c3-9322-605c41588d57" />
+안녕하세요.
