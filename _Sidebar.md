@@ -1,7 +1,7 @@
 <!-- 섹션 -->
 <h1> 프로젝트 소개 </h1>
-블라블가
-<br><br><br>
+블라블라
+<br>
 
 
 <!-- 섹션 -->
@@ -10,7 +10,7 @@
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 김흥래</a> </li>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 홍길동</a> </li>
     </ul>
-<br><br><br>
+<br>
 
 
 <!-- 섹션 -->
