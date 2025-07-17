@@ -17,5 +17,6 @@
 <h1> 프로젝트 </h1>
 <ul>
     <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EC%B6%94%EC%B2%9C%EB%8F%84%EC%84%9C">추천도서</a></li>
-    <li><a href="#">내용2</a></li>
+    <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0">코드리뷰</a></li>
+<li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0">코드리뷰</a></li>
 </ul>
