@@ -15,12 +15,7 @@
 
 <!-- 섹션 -->
 <h1> 프로젝트 </h1>
-    <details>
-        <summary>
-            기술문서
-        </summary>
-        <ul>
-            <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EC%B6%94%EC%B2%9C%EB%8F%84%EC%84%9C">추천도서</a></li>
-            <li><a href="#">내용2</a></li>
-        </ul>
-    </details>
+<ul>
+    <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EC%B6%94%EC%B2%9C%EB%8F%84%EC%84%9C">추천도서</a></li>
+    <li><a href="#">내용2</a></li>
+</ul>
