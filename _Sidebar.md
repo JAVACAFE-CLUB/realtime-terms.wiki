@@ -14,6 +14,7 @@
 <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EB%B0%95%EC%83%81%EC%97%B0">박상연</a> </li>
 <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EC%86%90%EC%9D%80%EB%B9%84">손은비</a> </li>
 <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EC%A1%B0%EC%97%B0%EC%A3%BC">조연주</a> </li>
+<li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EC%9C%A0%EC%8A%B9%EB%AF%BC">유승민</a> </li>
 <li><a href="#"> 홍길동</a> </li>
     </ul>
 <br>
