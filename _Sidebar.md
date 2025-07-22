@@ -12,9 +12,9 @@
 <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EC%A0%95%EC%84%B1%EC%9A%B1">정성욱</a> </li>
 <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EA%B9%80%EC%A7%80%ED%9B%88">김지훈</a> </li>
 <li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EB%B0%95%EC%83%81%EC%97%B0">박상연</a> </li>
-<li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EC%86%90%EC%9D%80%EB%B9%84">손은비</a>
-</li>
-        <li><a href="#"> 홍길동</a> </li>
+<li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EC%86%90%EC%9D%80%EB%B9%84">손은비</a> </li>
+<li><a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EA%B5%AC%EC%84%B1%EC%9B%90_%EC%A1%B0%EC%97%B0%EC%A3%BC">조연주</a> </li>
+<li><a href="#"> 홍길동</a> </li>
     </ul>
 <br>
 
