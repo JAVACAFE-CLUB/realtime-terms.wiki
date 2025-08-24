@@ -2,8 +2,12 @@
 <h1> 프로젝트 소개 </h1>
 <a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B2%80%EC%83%89%EC%96%B4-%EC%84%9C%EB%B9%84%EC%8A%A4">실시간 검색어 서비스 개요</a>
 <br>
-<a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/25%EB%85%84-%EB%AA%A8%EC%9E%84%EC%9D%BC">25연도 모임일</a>
+<a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/25%EB%85%84-%EB%AA%A8%EC%9E%84%EC%9D%BC">25년도 모임일</a>
 <br>
+<a href="https://github.com/JAVACAFE-CLUB/realtime-terms/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D">프로젝트 설계</a>
+<br>
+
+
 
 
 <!-- 섹션 -->
